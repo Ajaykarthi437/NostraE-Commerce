@@ -1,0 +1,775 @@
+/* IMPORT POPPINS FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* GLOBAL FIX */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;  /* Apply Poppins globally */
+}
+
+/* OFFER BAR */
+.offer {
+    width: 100%;
+    background-color: #1D232C;
+    color: #fff;
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+    position: relative;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* CLOSE BUTTON */
+.close-offer {
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: 0.2s ease;
+}
+
+.close-offer:hover {
+    transform: scale(1.2);
+    color: #ff9800;
+}
+
+/* NAVBAR WRAPPER */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #e5e5e5; 
+}
+
+/* CONTAINER TO KEEP NAV INSIDE CENTERED BOX */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 2em;
+    font-weight: 700;
+    color: #17181A;
+    margin: 0;
+}
+
+/* NAVBAR LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: #17181A;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links li a:hover {
+    color: #fbbf24;
+    transform: scale(1.05);
+}
+/* HERO / SALE SECTION */
+.sale-image {
+    position: relative;
+    width: 100%;
+    height: 600px;             /* Fixed height for desktop */
+    overflow: hidden;
+}
+
+.sale-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* Cover entire container */
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* CONTENT ON TOP */
+.sale-content {
+    position: absolute;
+    top: 20%;                  /* Push content slightly from top */
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: #ffffff;
+    z-index: 10;
+
+    animation: fadeInUp 1.5s ease forwards;
+}
+
+/* HEADLINE */
+.sale-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px rgba(0,0,0,0.6); /* Makes text readable */
+}
+
+/* PARAGRAPH */
+.sale-content p {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* BUTTON */
+.sale-content button {
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    background-color: black;
+    color: red;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.sale-content button:hover {
+    background-color: gray;
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* IMAGE HOVER ZOOM EFFECT */
+.sale-image:hover img {
+    transform: scale(1.05);
+}
+
+/* ANIMATION KEYFRAMES */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+/* Brand Section */
+.brand {
+    width: 100%;
+    text-align: center;
+    padding: 60px 0;
+}
+
+/* Heading */
+.brand h4 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #17181A;
+}
+
+/* BRAND CONTAINER – FULL WIDTH */
+.brand-logos {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;   /* FULL WIDTH BALANCING */
+    gap: 50px 80px;                  /* row gap + column gap */
+    padding: 0 40px;                 /* left/right spacing */
+    box-sizing: border-box;
+}
+
+/* EACH BRAND */
+.brand-box {
+    width: 150px;                    /* more space per brand */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+/* BRAND IMAGES */
+.brand-box img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    filter: grayscale(25%);
+    transition: 0.3s ease;
+}
+
+/* BRAND TEXT */
+.brand-box strong {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #17181A;
+    transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.brand-box:hover {
+    transform: translateY(-8px);
+}
+
+.brand-box:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+.brand-box:hover strong {
+    color: #fbbf24;
+}
+
+/* ABOUT SECTION */
+.about {
+    width: 100%;
+    padding: 60px 0;
+    background: #f9fafb;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.about-container h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.about-container__right {
+    text-align: right;  /* FIXED: moved to the right */
+    font-size: 1rem;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* GRID FOR BOXES */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* EACH BOX */
+.about-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+/* ICONS */
+.about-box i {
+    font-size: 40px;       /* small but bold */
+    margin-bottom: 12px;
+    color: #1d4ed8;
+    transition: 0.3s ease;
+}
+
+/* TITLE */
+.about-box h5 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* TEXT */
+.about-box p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* HOVER EFFECT */
+.about-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.about-box:hover i {
+    color: #fbbf24;
+    transform: scale(1.2);
+}
+
+/*Arrivals Section*/
+.arrivals {
+    width: 100%;
+    text-align: center;
+    margin: 40px 0;
+}
+
+.arrivals h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.arrivals-img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.arrivals-img_1 {
+    position: relative;
+    width: 250px;
+    cursor: pointer;
+}
+
+.arrivals-img_1 img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+    z-index: 1;
+}
+
+.arrivals-img_1:hover img {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* BUTTON ABOVE IMAGE */
+.arrivals-img_1 button {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 22px;
+    background: #000;
+    color: #fff;
+    font-weight: bold;         /* BOLD FONT */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 2;                /* BUTTON ON TOP */
+    transition: all 0.3s ease;
+    opacity: 0.85;
+}
+
+.arrivals-img_1 button:hover {
+    background: #ff9800;
+    color: #fff;
+    transform: translateX(-50%) scale(1.1);
+    opacity: 1;
+}
+
+/* MAIN CONTAINER */
+.sports-arrivals {
+    width: 100%;
+    text-align: center;
+    margin: 40px 0;
+}
+
+/* CENTERED HEADING */
+.sports-arrivals h1 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* GRID WRAPPER */
+.arrivals-img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* EACH IMAGE BOX */
+.arrivals-img_1 {
+    position: relative;
+    width: 250px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* IMAGE STYLE */
+.arrivals-img_1 img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.5s ease, opacity 0.4s ease;
+    z-index: 1;
+}
+
+/* IMAGE ZOOM ON HOVER */
+.arrivals-img_1:hover img {
+    transform: scale(1.07);
+    opacity: 0.95;
+}
+
+/* BUTTON — REDUCED SIZE + INLINE WITH STRONG TAG */
+.arrivals-img_1 button {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 6px 16px;           /* Reduced button size */
+    background: #000;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    z-index: 2;
+    opacity: 0.9;
+
+    display: inline-flex;        /* Keeps strong + arrow on same line */
+    align-items: center;
+    gap: 5px;
+
+    transition: 0.3s ease;
+}
+
+/* RIGHT ARROW */
+.arrivals-img_1 button::after {
+    content: "→";
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+/* BUTTON HOVER ANIMATION */
+.arrivals-img_1 button:hover {
+    background: #ff9800;
+    transform: translateX(-50%) scale(1.08);
+    opacity: 1;
+}
+
+/* ARROW SLIDES RIGHT ON HOVER */
+.arrivals-img_1 button:hover::after {
+    transform: translateX(4px);
+}
+
+/* Most Wanted */
+
+/* MAIN CONTAINER */
+.mostwanted {
+    width: 100%;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.mostwanted h1 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.mostwanted-img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* CARD */
+.mostwanted-img_1 {
+    position: relative;
+    width: 250px;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+/* IMAGE */
+.mostwanted-img_1 img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* Image hover zoom */
+.mostwanted-img_1:hover img {
+    transform: scale(1.05);
+}
+
+/* SALE TAG - TOP LEFT */
+.mostwanted-img_1 p {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: red;
+    color: #fff;
+    font-weight: bold;
+    padding: 5px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    z-index: 3;
+}
+
+/* HEART ICON - FIXED BOTTOM RIGHT */
+.mostwanted-img_1 i {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+
+    font-size: 22px;
+    color: #000;
+
+    border-radius: 50%;
+
+    transition: transform 0.3s ease, color 0.3s ease;
+    z-index: 3;
+}
+
+/* HEART ICON HOVER */
+.mostwanted-img_1 i:hover {
+    color: #ff0000;      /* Heart turns red on hover */
+    transform: scale(1.2); /* Slight pop effect */
+}
+
+/* MAIN BANNER */
+.downbanner {
+    width: 100%;
+    background-color: #1D232C; /* Dark grey background */
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+/* SINGLE CONTAINER */
+.downbanner-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 900px;             /* Container width */
+    height: 220px;            /* Container height */
+    background-color: #1D232C;
+    border-radius: 12px;
+    padding: 20px 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect for container */
+.downbanner-container:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTENT SECTION */
+.downbanner-content {
+    flex: 0.55; /* About 55% for text */
+    padding-right: 20px;
+}
+
+/* TITLE */
+.downbanner-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    color: #fff;      /* White text */
+    font-weight: 700; /* Bold */
+}
+
+/* SUBTITLE */
+.downbanner-content h4 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+    color: #fff;      /* White text */
+    font-weight: 600; /* Slightly bold */
+}
+
+/* BUTTON */
+.downbanner-content button {
+    padding: 8px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.downbanner-content button:hover {
+    background-color: #ff9800;
+    transform: scale(1.05);
+}
+
+/* IMAGE SECTION */
+.downbanner-image {
+    flex: 0.4; /* 40% of container width */
+    display: flex;
+    justify-content: flex-end;
+}
+
+.downbanner-image img {
+    width: 100%;      /* Fill the 40% width */
+    height: auto;
+    max-height: 180px; /* Slightly higher image */
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+.downbanner-image img:hover {
+    transform: scale(1.05);
+}
+
+/* SIGNUP SECTION */
+.signup {
+    width: 100%; /* Full width */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0; /* Top and bottom spacing */
+}
+
+/* SIGNUP CONTAINER */
+.signup-container {
+    width: 90%;        /* Take most of the page width */
+    max-width: 800px;  /* Limit maximum width */
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    color: #1D232C;
+}
+
+/* HEADING */
+.signup-container h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* SUBHEADING */
+.signup-container h4 {
+    font-size: 1rem;
+    margin-bottom: 25px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* INPUT BOX */
+.signup-container input[type="email"] {
+    width: 100%; /* Take full width of container */
+    max-width: 600px; /* Optional: limit maximum width */
+    padding: 12px 15px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 3px solid #1D232C;
+    outline: none;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+/* INPUT FOCUS EFFECT */
+.signup-container input[type="email"]:focus {
+    box-shadow: 0 0 8px
+}
+
+/* FOOTER MAIN */
+.footer {
+    width: 100%;
+    background-color: #1D232C; /* Dark footer background */
+    color: #fff;
+    padding: 60px 0 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+/* FOOTER CONTAINER */
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* ABOUT SECTION */
+.footer-about h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 0;
+}
+
+/* SOCIAL SECTION */
+.footer-social h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #2A2F3A;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    background-color: #ff9800;
+    transform: scale(1.1);
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0 0;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    color: #ccc;
+}
+
+
+
+
+
+
+
+
+
+
+

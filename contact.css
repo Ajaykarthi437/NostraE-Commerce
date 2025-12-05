@@ -1,0 +1,289 @@
+/* IMPORT POPPINS FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* GLOBAL FIX */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;  /* Apply Poppins globally */
+}
+
+/* Hamburger always visible */
+.hamburger {
+    display: flex; /* Always visible now */
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger div {
+    width: 25px;
+    height: 3px;
+    background: #17181A;
+    transition: all 0.3s ease;
+}
+
+/* Nav links default hidden on mobile and toggled by JS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    transition: all 0.3s ease;
+}
+
+/* Toggle state for mobile menu */
+.nav-links.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background: #fff;
+    padding: 20px 0;
+    text-align: center;
+    gap: 20px;
+}
+
+/* Hamburger animation (optional) */
+.hamburger.toggle div:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.toggle div:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.toggle div:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* NAVBAR WRAPPER */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #e5e5e5; 
+}
+
+/* CONTAINER TO KEEP NAV INSIDE CENTERED BOX */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo {
+    font-size: 2em;
+    font-weight: 700;
+    color: #17181A;
+    margin: 0;
+}
+
+/* NAVBAR LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    color: #17181A;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links li a:hover {
+    color: #fbbf24;
+    transform: scale(1.05);
+}
+/* CONTACT SECTION */
+.contact-section {
+    width: 100%;
+    background-color: #000; /* Black background */
+    color: #fff;
+    padding: 80px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTACT CONTAINER */
+.contact-container {
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+}
+
+/* HEADING */
+.contact-container h1 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* FORM STYLING */
+.contact-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; */
+}
+
+/* FORM GROUP */
+.form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.form-contact{
+    width: 80%; 
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* INPUT FIELDS */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%; /* 80% width */
+    padding: 15px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #fff;
+    background-color: #111;
+    color: #fff;
+    outline: none;
+    resize: vertical; /* Makes textarea expandable */
+    transition: all 0.3s ease;
+}
+
+/* INPUT FOCUS EFFECT */
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form textarea:focus {
+    border-color: #ff9800;
+    box-shadow: 0 0 8px #ff9800;
+}
+
+/* SUBMIT BUTTON */
+.contact-form button {
+    width: 40%;
+    padding: 15px 0;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff9800;
+    color: #000;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #e68a00;
+    transform: scale(1.05);
+}
+
+/* FOOTER MAIN */
+.footer {
+    width: 100%;
+    background-color: #1D232C; /* Dark footer background */
+    color: #fff;
+    padding: 60px 0 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+/* FOOTER CONTAINER */
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap; /* Makes it responsive */
+}
+
+/* ABOUT SECTION */
+.footer-about h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 300px;
+    margin: 0;
+}
+
+/* SOCIAL MEDIA SECTION */
+.footer-social h3 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #2A2F3A;
+    border-radius: 50%;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon i {
+    color: #fff; /* Ensures icon is white */
+}
+
+/* Hover effect */
+.social-icon:hover {
+    background-color: #ff9800;
+    transform: scale(1.1);
+}
+
+/* FOOTER BOTTOM / COPYRIGHT */
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0 0;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    color: #ccc;
+}
